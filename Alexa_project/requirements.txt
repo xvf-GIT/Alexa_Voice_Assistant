@@ -1,0 +1,7 @@
+SpeechRecognition
+pyttsx3
+pywhatkit
+wikipedia
+pyjokes
+pyaudio
+pipwin
